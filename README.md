@@ -1,5 +1,7 @@
 # Otodata propane gauge (Bluetooth) for Home Assistant
 
+> **Archived - use [jterrace/ha-otodata-ble](https://github.com/jterrace/ha-otodata-ble) instead.** It does the same thing better (automatic discovery, set up from the UI, listed in HACS, fuel-remaining sensor). This repo stays here for reference; it works, but won't be developed further.
+
 Read your **Otodata propane tank monitor** locally over Bluetooth - **no cloud, no account, no internet**.
 
 Otodata gauges (supplied by many propane companies; models like **TM5035, TM5040, TM774**, often sold under the Nee-Vo name) send your tank level to Otodata's cloud over cellular. They *also* broadcast it over Bluetooth every few seconds. This integration listens to those broadcasts through Home Assistant's Bluetooth: a local adapter, or any **ESPHome Bluetooth proxy** near the tank.
